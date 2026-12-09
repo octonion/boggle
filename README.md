@@ -207,3 +207,5 @@ given seed need not reproduce the original program's exact random boards;
 the intended uniform dice-shuffling and face-selection distributions are
 the same. Monte Carlo frequency estimates are not an exact enumeration
 of all boards.
+
+The [October CUDA prototype](boggle-cuda/README.md) includes a host oracle and a GPU comparison against this CPU simulator. The [original Zen 3 CPU timings](benchmarks/2026-10-30/comparison-znver3.json) accompany the October benchmark records.
