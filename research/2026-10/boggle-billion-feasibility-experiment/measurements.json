@@ -1,0 +1,79 @@
+{
+  "cpu": "Intel Xeon Platinum 8370C, virtualized",
+  "compiler": "GCC 14.2.0",
+  "flags": "-O3 -std=c++17 -pthread -march=znver3",
+  "dictionary": "CMU-derived, 117087 accepted words; not repository TWL06",
+  "boards_per_trial": 100000,
+  "seed": 42,
+  "workers": 1,
+  "trials": [
+    {
+      "trial": 1,
+      "mode": "relaxed",
+      "seconds": 2.3822,
+      "sha256": "59f093d726dc74d77f9d65ac02ee0e62592b6e1c4c48180a350fb0870c215b76",
+      "diagnostics": "mode=relaxed words=117087 nodes=278244 seconds=2.3822 boards_per_sec=41977.9 checksum=0 states=0 checks=0 check_steps=0"
+    },
+    {
+      "trial": 1,
+      "mode": "generate",
+      "seconds": 0.0149603,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "diagnostics": "mode=generate words=117087 nodes=278244 seconds=0.0149603 boards_per_sec=6.68436e+06 checksum=9597504889111 states=0 checks=0 check_steps=0"
+    },
+    {
+      "trial": 1,
+      "mode": "dfs",
+      "seconds": 1.74323,
+      "sha256": "59f093d726dc74d77f9d65ac02ee0e62592b6e1c4c48180a350fb0870c215b76",
+      "diagnostics": "mode=dfs words=117087 nodes=278244 seconds=1.74323 boards_per_sec=57364.8 checksum=0 states=0 checks=0 check_steps=0"
+    },
+    {
+      "trial": 2,
+      "mode": "generate",
+      "seconds": 0.015622,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "diagnostics": "mode=generate words=117087 nodes=278244 seconds=0.015622 boards_per_sec=6.40124e+06 checksum=9597504889111 states=0 checks=0 check_steps=0"
+    },
+    {
+      "trial": 2,
+      "mode": "relaxed",
+      "seconds": 2.34864,
+      "sha256": "59f093d726dc74d77f9d65ac02ee0e62592b6e1c4c48180a350fb0870c215b76",
+      "diagnostics": "mode=relaxed words=117087 nodes=278244 seconds=2.34864 boards_per_sec=42577.8 checksum=0 states=0 checks=0 check_steps=0"
+    },
+    {
+      "trial": 2,
+      "mode": "dfs",
+      "seconds": 1.51368,
+      "sha256": "59f093d726dc74d77f9d65ac02ee0e62592b6e1c4c48180a350fb0870c215b76",
+      "diagnostics": "mode=dfs words=117087 nodes=278244 seconds=1.51368 boards_per_sec=66064.3 checksum=0 states=0 checks=0 check_steps=0"
+    },
+    {
+      "trial": 3,
+      "mode": "dfs",
+      "seconds": 1.56987,
+      "sha256": "59f093d726dc74d77f9d65ac02ee0e62592b6e1c4c48180a350fb0870c215b76",
+      "diagnostics": "mode=dfs words=117087 nodes=278244 seconds=1.56987 boards_per_sec=63699.7 checksum=0 states=0 checks=0 check_steps=0"
+    },
+    {
+      "trial": 3,
+      "mode": "generate",
+      "seconds": 0.0152821,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "diagnostics": "mode=generate words=117087 nodes=278244 seconds=0.0152821 boards_per_sec=6.5436e+06 checksum=9597504889111 states=0 checks=0 check_steps=0"
+    },
+    {
+      "trial": 3,
+      "mode": "relaxed",
+      "seconds": 4.10164,
+      "sha256": "59f093d726dc74d77f9d65ac02ee0e62592b6e1c4c48180a350fb0870c215b76",
+      "diagnostics": "mode=relaxed words=117087 nodes=278244 seconds=4.10164 boards_per_sec=24380.5 checksum=0 states=0 checks=0 check_steps=0"
+    }
+  ],
+  "medians": {
+    "dfs": 1.56987,
+    "relaxed": 2.3822,
+    "generate": 0.0152821
+  }
+}

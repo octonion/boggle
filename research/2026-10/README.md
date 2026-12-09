@@ -1,0 +1,3 @@
+# October Boggle experiments
+
+The [analytic path study](boggle_analytic_methods_2026/) and [batch computation](boggle_batch_analytic_2026/) contain exact expected path counts, bounded word-occurrence probabilities and small-board checks. The [billion-board feasibility harness](boggle-billion-feasibility-experiment/), [GPU leaf-pruning experiment](boggle-cuda-literature-probe/) and [Knights Landing experiment](boggle-knl-gcc15-fixed/) preserve their original scope and measurements. The [CUDA source variants](cuda-prototypes/) belong to earlier experiments. The independently replayed CPU/GPU comparison is in [boggle-cuda](../../boggle-cuda/README.md).
